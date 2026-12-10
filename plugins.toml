@@ -1073,6 +1073,51 @@ Ce plugin s'inspire du plugin « Remove Perfect Albums » pour Picard v2, créé
 fr = "Supprimer les albums correspondants"
 
 [[plugins]]
+id = "remove-processed-albums"
+uuid = "709162a0-da45-40ef-a759-9b7587a8edd7"
+name = "Remove Processed Albums"
+description = "Remove processed albums with saved files, no unmatched files, and no overmatched tracks."
+git_url = "https://github.com/nihaltp/picard-plugin-remove-processed-albums"
+categories = [
+  "ui",
+]
+trust_level = "community"
+authors = [
+  "Bob Swift",
+  "NIHAL T P",
+]
+added_at = "2026-12-10T20:31:05Z"
+updated_at = "2026-12-10T20:31:05Z"
+homepage = "https://github.com/nihaltp/picard-plugin-remove-processed-albums"
+license = "GPL-2.0-or-later"
+license_url = "https://www.gnu.org/licenses/gpl-2.0.html"
+long_description = """
+Removes loaded albums from the Picard interface when all existing
+files are saved and no unmatched files remain. Every track must have
+either exactly one linked file or no linked file, and tracks with linked
+files must be complete.
+
+Tracks without files are treated as acceptable. At least one linked file
+must exist, while unmatched files, unsaved files, and overmatched tracks
+prevent removal.
+
+Based on Remove Matched Albums by Bob Swift."""
+maintainers = [
+  "Nihal T P",
+]
+report_bugs_to = "https://github.com/nihaltp/picard-plugin-remove-processed-albums/issues"
+versioning_scheme = "semver"
+
+[plugins.description_i18n]
+fr = "Supprime les albums traités dont tous les fichiers existants sont enregistrés, sans fichier non associé ni piste sur-associée."
+
+[plugins.long_description_i18n]
+fr = "Supprime les albums chargés lorsque tous les fichiers existants sont enregistrés et qu'aucun fichier non associé ne reste. Chaque piste doit avoir exactement un fichier lié ou aucun fichier lié, et les pistes ayant un fichier lié doivent être complètes. Les pistes sans fichier sont acceptées, mais les fichiers non associés ou non enregistrés et les pistes sur-associées empêchent la suppression."
+
+[plugins.name_i18n]
+fr = "Supprimer les albums traités"
+
+[[plugins]]
 id = "replaygain2"
 uuid = "74807b76-c451-419f-bbd4-42a78e2444a6"
 name = "ReplayGain 2.0"
